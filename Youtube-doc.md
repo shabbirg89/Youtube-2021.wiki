@@ -146,6 +146,10 @@ def retrieve_most_similar_videos(arr,files,given_video,position,tag_list,color_l
 
 ```
 
+```javascript
+console.log('Hi this is javascript');
+```
+
 ### Final complete code Link
 [Click to view the code](https://colab.research.google.com/drive/1o4zyllbMJxx5LbH9G6wrXmldlgX7HkdE#scrollTo=1wE406xGLXwG)
 
